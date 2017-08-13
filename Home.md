@@ -1,0 +1,1 @@
+Parsers of dasks like: betexplorer.com, dev.bmbets.com, oddsportal.com and betbrain.com. This soft get all matches all sports with their data like: dates, bookmakers, tournaments, counties, names matches and another. Have some settings: can write own timme zone, can parsing for today, tomorrow and after. Work with proxies.
